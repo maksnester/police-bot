@@ -25,8 +25,6 @@ concurrency:
 
 jobs:
   check:
-    # Scheduled runs only start once you set the repository variable CHECKER_ENABLED=true
-    if: github.event_name == 'workflow_dispatch' || vars.CHECKER_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
