@@ -2,7 +2,7 @@ name: Appointment checker
 
 on:
   schedule:
-    - cron: "3,13,23,33,43,53 * * * *"  # GitHub may start scheduled runs late when busy
+    - cron: 26 * * * *  # GitHub may start scheduled runs late when busy
   workflow_dispatch:
     inputs:
       mode:
